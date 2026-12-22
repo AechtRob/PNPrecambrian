@@ -13,11 +13,11 @@ public class GenLayerPrecambrianRiftMix extends GenLayer
 
     //Trenches to use:
     public Biome PROTEROZOIC_RIFT = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:proterozoic_rift"));
-    public int PROTEROZOIC_RIFT_ID = Biome.getIdForBiome(PROTEROZOIC_RIFT);
+    public final int PROTEROZOIC_RIFT_ID = Biome.getIdForBiome(PROTEROZOIC_RIFT);
 
     //Biomes to include for trenches:
     public Biome PROTEROZOIC_LAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:proterozoic_hills"));
-    public int PROTEROZOIC_LAND_ID =  Biome.getIdForBiome(PROTEROZOIC_LAND);
+    public final int PROTEROZOIC_LAND_ID =  Biome.getIdForBiome(PROTEROZOIC_LAND);
 
 
     public GenLayerPrecambrianRiftMix(long p_i2129_1_, GenLayer p_i2129_3_, GenLayer p_i2129_4_)

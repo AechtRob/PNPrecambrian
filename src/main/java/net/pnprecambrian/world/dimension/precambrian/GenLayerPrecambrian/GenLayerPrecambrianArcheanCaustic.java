@@ -8,10 +8,10 @@ import net.minecraft.world.gen.layer.IntCache;
 public class GenLayerPrecambrianArcheanCaustic extends GenLayer {
 
     public Biome CAUSTIC = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:archean_caustic"));
-    public int CAUSTIC_ID =  Biome.getIdForBiome(CAUSTIC);
+    public final int CAUSTIC_ID =  Biome.getIdForBiome(CAUSTIC);
 
     public Biome PRECAMBRIAN_LAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:proterozoic_hills"));
-    public int PRECAMBRIAN_LAND_ID =  Biome.getIdForBiome(PRECAMBRIAN_LAND);
+    public final int PRECAMBRIAN_LAND_ID =  Biome.getIdForBiome(PRECAMBRIAN_LAND);
 
     public GenLayerPrecambrianArcheanCaustic(long seed, GenLayer genlayer) {
         super(seed);

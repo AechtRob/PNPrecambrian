@@ -9,10 +9,10 @@ public class GenLayerArcheanContinents extends GenLayer
 {
 
     public static Biome ARCHEAN_SEA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:archean_shallow_sea"));
-    public static int ARCHEAN_SEA_ID =  Biome.getIdForBiome(ARCHEAN_SEA);
+    public final int ARCHEAN_SEA_ID = Biome.getIdForBiome(ARCHEAN_SEA);
 
     public Biome ARCHEAN_WINDSWEPT = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:archean_windswept"));
-    public int ARCHEAN_WINDSWEPT_ID =  Biome.getIdForBiome(ARCHEAN_WINDSWEPT);
+    public final int ARCHEAN_WINDSWEPT_ID =  Biome.getIdForBiome(ARCHEAN_WINDSWEPT);
 
 
     public GenLayerArcheanContinents(long seed, GenLayer genLayer)
@@ -64,7 +64,7 @@ public class GenLayerArcheanContinents extends GenLayer
         return aint1;
     }
 
-    public static boolean isSea(int i) {
+    public boolean isSea(int i) {
         return i == ARCHEAN_SEA_ID;
     }
     

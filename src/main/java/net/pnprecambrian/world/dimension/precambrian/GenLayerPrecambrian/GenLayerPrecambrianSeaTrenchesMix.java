@@ -16,25 +16,25 @@ public class GenLayerPrecambrianSeaTrenchesMix extends GenLayer
 
     //Trenches to use:
     public Biome EDIACARAN_TRENCH = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:ediacaran_trench"));
-    public int EDIACARAN_TRENCH_ID = Biome.getIdForBiome(EDIACARAN_TRENCH);
+    public final int EDIACARAN_TRENCH_ID = Biome.getIdForBiome(EDIACARAN_TRENCH);
     public Biome ARCHEAN_TRENCH = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:archean_trench"));
-    public int ARCHEAN_TRENCH_ID = Biome.getIdForBiome(ARCHEAN_TRENCH);
+    public final int ARCHEAN_TRENCH_ID = Biome.getIdForBiome(ARCHEAN_TRENCH);
     
     //Biomes to include for trenches:
     public Biome ARCHEAN_SEA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:archean_shallow_sea"));
-    public int ARCHEAN_SEA_ID =  Biome.getIdForBiome(ARCHEAN_SEA);
+    public final int ARCHEAN_SEA_ID =  Biome.getIdForBiome(ARCHEAN_SEA);
     public Biome EDIACARAN_HILLS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:ediacaran_extreme_hills"));
-    public int EDIACARAN_HILLS_ID =  Biome.getIdForBiome(EDIACARAN_HILLS);
+    public final int EDIACARAN_HILLS_ID =  Biome.getIdForBiome(EDIACARAN_HILLS);
     public Biome EDIACARAN_FRONDOSE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:ediacaran_frondose_forest"));
-    public int EDIACARAN_FRONDOSE_ID =  Biome.getIdForBiome(EDIACARAN_FRONDOSE);
+    public final int EDIACARAN_FRONDOSE_ID =  Biome.getIdForBiome(EDIACARAN_FRONDOSE);
     public Biome EDIACARAN_SEA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:precambrian_sea"));
-    public int EDIACARAN_SEA_ID =  Biome.getIdForBiome(EDIACARAN_SEA);
+    public final int EDIACARAN_SEA_ID =  Biome.getIdForBiome(EDIACARAN_SEA);
     public Biome EDIACARAN_SPARSE_OCEAN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:ediacaran_sparse_sea"));
-    public int EDIACARAN_SPARSE_OCEAN_ID =  Biome.getIdForBiome(EDIACARAN_SPARSE_OCEAN);
+    public final int EDIACARAN_SPARSE_OCEAN_ID =  Biome.getIdForBiome(EDIACARAN_SPARSE_OCEAN);
     public Biome EDIACARAN_STROMATOLITE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:ediacaran_stromatolite_pavement"));
-    public int EDIACARAN_STROMATOLITE_ID =  Biome.getIdForBiome(EDIACARAN_STROMATOLITE);
+    public final int EDIACARAN_STROMATOLITE_ID =  Biome.getIdForBiome(EDIACARAN_STROMATOLITE);
     public Biome EDIACARAN_REEF = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:ediacaran_shallow_reef"));
-    public int EDIACARAN_REEF_ID =  Biome.getIdForBiome(EDIACARAN_REEF);
+    public final int EDIACARAN_REEF_ID =  Biome.getIdForBiome(EDIACARAN_REEF);
 
     public GenLayerPrecambrianSeaTrenchesMix(long p_i2129_1_, GenLayer p_i2129_3_, GenLayer p_i2129_4_)
     {

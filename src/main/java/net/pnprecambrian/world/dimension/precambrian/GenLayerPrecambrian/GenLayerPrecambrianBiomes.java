@@ -9,19 +9,19 @@ import net.minecraft.world.gen.layer.IntCache;
 public class GenLayerPrecambrianBiomes extends GenLayer {
 
     public Biome PRECAMBRIAN_OCEAN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:precambrian_sea"));
-    public  int PRECAMBRIAN_OCEAN_ID =  Biome.getIdForBiome(PRECAMBRIAN_OCEAN);
+    public final int PRECAMBRIAN_OCEAN_ID =  Biome.getIdForBiome(PRECAMBRIAN_OCEAN);
     public  Biome HADEAN_LAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:precambrian_biome"));
-    public  int HADEAN_LAND_ID =  Biome.getIdForBiome(HADEAN_LAND);
+    public final int HADEAN_LAND_ID =  Biome.getIdForBiome(HADEAN_LAND);
     public  Biome PALEOPROTEROZOIC_LAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:paleoproterozoic_regolith"));
-    public  int PALEOPROTEROZOIC_LAND_ID =  Biome.getIdForBiome(PALEOPROTEROZOIC_LAND);
+    public final int PALEOPROTEROZOIC_LAND_ID =  Biome.getIdForBiome(PALEOPROTEROZOIC_LAND);
     public  Biome MESOPROTEROZOIC_SEA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:mesoproterozoic_carpet"));
-    public  int MESOPROTEROZOIC_SEA_ID =  Biome.getIdForBiome(MESOPROTEROZOIC_SEA);
+    public final int MESOPROTEROZOIC_SEA_ID =  Biome.getIdForBiome(MESOPROTEROZOIC_SEA);
     public  Biome PROTEROZOIC_LAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:proterozoic_hills"));
-    public  int PROTEROZOIC_LAND_ID =  Biome.getIdForBiome(PROTEROZOIC_LAND);
+    public final int PROTEROZOIC_LAND_ID =  Biome.getIdForBiome(PROTEROZOIC_LAND);
     public  Biome ARCHEAN_SEA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:archean_shallow_sea"));
-    public  int ARCHEAN_SEA_ID =  Biome.getIdForBiome(ARCHEAN_SEA);
+    public final int ARCHEAN_SEA_ID =  Biome.getIdForBiome(ARCHEAN_SEA);
     public  Biome CRYOGENIAN_DESERT = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cryogenian_desert"));
-    public  int CRYOGENIAN_DESERT_ID =  Biome.getIdForBiome(CRYOGENIAN_DESERT);
+    public final int CRYOGENIAN_DESERT_ID =  Biome.getIdForBiome(CRYOGENIAN_DESERT);
 
     private final int PrecambrianBiomes[] = new int[] {
             PRECAMBRIAN_OCEAN_ID, //default Ediacaran

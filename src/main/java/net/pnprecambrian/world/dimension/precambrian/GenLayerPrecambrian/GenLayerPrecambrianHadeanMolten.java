@@ -8,13 +8,13 @@ import net.minecraft.world.gen.layer.IntCache;
 public class GenLayerPrecambrianHadeanMolten extends GenLayer {
 
     public Biome PRECAMBRIAN_CRATERS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:hadean_craters"));
-    public  int PRECAMBRIAN_CRATERS_ID =  Biome.getIdForBiome(PRECAMBRIAN_CRATERS);
+    public final int PRECAMBRIAN_CRATERS_ID =  Biome.getIdForBiome(PRECAMBRIAN_CRATERS);
     public Biome PRECAMBRIAN_LAVA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:hadean_smelts"));
-    public  int PRECAMBRIAN_LAVA_ID =  Biome.getIdForBiome(PRECAMBRIAN_LAVA);
+    public final int PRECAMBRIAN_LAVA_ID =  Biome.getIdForBiome(PRECAMBRIAN_LAVA);
     public Biome PRECAMBRIAN_MAGMA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:hadean_lava"));
-    public  int PRECAMBRIAN_MAGMA_ID =  Biome.getIdForBiome(PRECAMBRIAN_MAGMA);
+    public final int PRECAMBRIAN_MAGMA_ID =  Biome.getIdForBiome(PRECAMBRIAN_MAGMA);
     public  Biome PRECAMBRIAN_LAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:precambrian_biome"));
-    public  int PRECAMBRIAN_LAND_ID =  Biome.getIdForBiome(PRECAMBRIAN_LAND);
+    public final int PRECAMBRIAN_LAND_ID =  Biome.getIdForBiome(PRECAMBRIAN_LAND);
 
     public GenLayerPrecambrianHadeanMolten(long seed, GenLayer genlayer) {
         super(seed);

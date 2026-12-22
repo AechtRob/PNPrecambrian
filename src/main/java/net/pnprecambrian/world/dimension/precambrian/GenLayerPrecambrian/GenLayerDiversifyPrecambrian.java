@@ -12,25 +12,25 @@ import net.pnprecambrian.world.biome.precambrian.BiomePrecambrianSea;
 public class GenLayerDiversifyPrecambrian extends GenLayer {
 
     public Biome PALEOPROTEROZOIC_REGOLITH = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:paleoproterozoic_regolith"));
-    public int PALEOPROTEROZOIC_REGOLITH_ID =  Biome.getIdForBiome(PALEOPROTEROZOIC_REGOLITH);
+    public final int PALEOPROTEROZOIC_REGOLITH_ID =  Biome.getIdForBiome(PALEOPROTEROZOIC_REGOLITH);
     public Biome PALEOPROTEROZOIC_SHALLOWS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:paleoproterozoic_shallows"));
-    public int PALEOPROTEROZOIC_SHALLOWS_ID =  Biome.getIdForBiome(PALEOPROTEROZOIC_SHALLOWS);
+    public final int PALEOPROTEROZOIC_SHALLOWS_ID =  Biome.getIdForBiome(PALEOPROTEROZOIC_SHALLOWS);
 
     public Biome CRYOGENIAN_OCEAN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cryogenian_ocean"));
-    public int CRYOGENIAN_OCEAN_ID =  Biome.getIdForBiome(CRYOGENIAN_OCEAN);
+    public final int CRYOGENIAN_OCEAN_ID =  Biome.getIdForBiome(CRYOGENIAN_OCEAN);
     public Biome CRYOGENIAN_LAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cryogenian_desert"));
-    public int CRYOGENIAN_LAND_ID =  Biome.getIdForBiome(CRYOGENIAN_LAND);
+    public final int CRYOGENIAN_LAND_ID =  Biome.getIdForBiome(CRYOGENIAN_LAND);
     public Biome TONIAN_SEA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:tonian_sea"));
-    public int TONIAN_SEA_ID =  Biome.getIdForBiome(TONIAN_SEA);
+    public final int TONIAN_SEA_ID =  Biome.getIdForBiome(TONIAN_SEA);
 
     public Biome EDIACARAN_OCEAN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:precambrian_sea"));
-    public int EDIACARAN_OCEAN_ID =  Biome.getIdForBiome(EDIACARAN_OCEAN);
+    public final int EDIACARAN_OCEAN_ID =  Biome.getIdForBiome(EDIACARAN_OCEAN);
     public Biome EDIACARAN_SPARSE_OCEAN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:ediacaran_sparse_sea"));
-    public int EDIACARAN_SPARSE_OCEAN_ID =  Biome.getIdForBiome(EDIACARAN_SPARSE_OCEAN);
+    public final int EDIACARAN_SPARSE_OCEAN_ID =  Biome.getIdForBiome(EDIACARAN_SPARSE_OCEAN);
     public Biome EDIACARAN_OCEAN_HILLS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:ediacaran_extreme_hills"));
-    public int EDIACARAN_OCEAN_HILLS_ID =  Biome.getIdForBiome(EDIACARAN_OCEAN_HILLS);
+    public final int EDIACARAN_OCEAN_HILLS_ID =  Biome.getIdForBiome(EDIACARAN_OCEAN_HILLS);
     public Biome EDIACARAN_FRONDOSE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:ediacaran_frondose_forest"));
-    public int EDIACARAN_FRONDOSE_ID =  Biome.getIdForBiome(EDIACARAN_FRONDOSE);
+    public final int EDIACARAN_FRONDOSE_ID =  Biome.getIdForBiome(EDIACARAN_FRONDOSE);
 
     private final int PaleoproterozoicBiomes[] = new int[] {
              PALEOPROTEROZOIC_REGOLITH_ID,

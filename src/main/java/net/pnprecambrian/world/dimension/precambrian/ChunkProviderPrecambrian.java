@@ -688,8 +688,17 @@ public class ChunkProviderPrecambrian implements IChunkGenerator {
                                 if (biomePrecambrian.getBiomeType() == EnumBiomeTypePrecambrian.Hadean
                                         || biomePrecambrian.getBiomeType() == EnumBiomeTypePrecambrian.Archean) {
                                     iblockstate1 = STONE_LAVA_ROCK;
-                                } else {
+                                } else { //Generic underwaters:
                                     iblockstate1 = STONE_STONE;
+                                    if (rand.nextInt(5) != 0) {
+                                        iblockstate1 = Blocks.GRAVEL.getDefaultState();
+                                    }
+                                    if (rand.nextInt(16) == 0) {
+                                        iblockstate1 = Blocks.COBBLESTONE.getDefaultState();
+                                    }
+                                    if (rand.nextInt(24) == 0) {
+                                        iblockstate1 = Blocks.CLAY.getDefaultState();
+                                    }
                                 }
                             }
                             else {

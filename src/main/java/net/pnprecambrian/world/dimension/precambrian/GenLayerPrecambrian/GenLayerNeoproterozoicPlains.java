@@ -9,16 +9,16 @@ public class GenLayerNeoproterozoicPlains extends GenLayer
 {
 
     public Biome CRYOGENIAN_OCEAN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cryogenian_ocean"));
-    public int CRYOGENIAN_OCEAN_ID =  Biome.getIdForBiome(CRYOGENIAN_OCEAN);
+    public final int CRYOGENIAN_OCEAN_ID =  Biome.getIdForBiome(CRYOGENIAN_OCEAN);
     public Biome CRYOGENIAN_BEACH = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cryogenian_beach"));
-    public int CRYOGENIAN_BEACH_ID =  Biome.getIdForBiome(CRYOGENIAN_BEACH);
+    public final int CRYOGENIAN_BEACH_ID =  Biome.getIdForBiome(CRYOGENIAN_BEACH);
 
     public Biome CRYOGENIAN_LAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cryogenian_desert"));
-    public int CRYOGENIAN_LAND_ID =  Biome.getIdForBiome(CRYOGENIAN_LAND);
+    public final int CRYOGENIAN_LAND_ID =  Biome.getIdForBiome(CRYOGENIAN_LAND);
 
 
     public Biome PLAINS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:neoproterozoic_plains"));
-    public int PLAINS_ID =  Biome.getIdForBiome(PLAINS);
+    public final int PLAINS_ID =  Biome.getIdForBiome(PLAINS);
 
     public GenLayerNeoproterozoicPlains(long seed, GenLayer genLayer)
     {

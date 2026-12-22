@@ -8,11 +8,11 @@ import net.minecraft.world.gen.layer.IntCache;
 public class GenLayerPrecambrianHadeanLavaEdge extends GenLayer {
 
     public Biome PRECAMBRIAN_LAVA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:hadean_smelts"));
-    public  int PRECAMBRIAN_LAVA_ID =  Biome.getIdForBiome(PRECAMBRIAN_LAVA);
+    public final int PRECAMBRIAN_LAVA_ID =  Biome.getIdForBiome(PRECAMBRIAN_LAVA);
     public  Biome PRECAMBRIAN_LAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:precambrian_biome"));
-    public  int PRECAMBRIAN_LAND_ID =  Biome.getIdForBiome(PRECAMBRIAN_LAND);
+    public final int PRECAMBRIAN_LAND_ID =  Biome.getIdForBiome(PRECAMBRIAN_LAND);
     public Biome PRECAMBRIAN_LAVA_HELPER= Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:hadean_smelts_helper"));
-    public  int PRECAMBRIAN_LAVA_HELPER_ID =  Biome.getIdForBiome(PRECAMBRIAN_LAVA_HELPER);
+    public final int PRECAMBRIAN_LAVA_HELPER_ID =  Biome.getIdForBiome(PRECAMBRIAN_LAVA_HELPER);
 
     public GenLayerPrecambrianHadeanLavaEdge(long seed, GenLayer genlayer) {
         super(seed);
